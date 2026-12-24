@@ -8,7 +8,7 @@ public class Main {
     public static void main(String[] args) {
         LocalDate hoje = LocalDate.of(2026, 12, 23);
 
-        Divida divida = new Divida("Ana", new BigDecimal("5000.00"), LocalDate.of(2026, 7, 5));
+        Divida divida = new Divida("Ana", new BigDecimal("1000.00"), LocalDate.of(2026, 7, 5));
 
         System.out.println("Cliente: " + divida.getCliente());
         System.out.println("Valor original: R$ " + divida.getValorOriginal());
@@ -29,7 +29,7 @@ public class Main {
         System.out.println("Saldo: R$ " + calculadora.calcularSaldo(divida, hoje));
 
         BigDecimal saldo = calculadora.calcularSaldo(divida, hoje);
-        BigDecimal valorMensal = new BigDecimal("19.00");
+        BigDecimal valorMensal = new BigDecimal("300.00");
 
         SimuladorDeParcelas simulador = new SimuladorDeParcelas();
         if (simulador.propostaValida(saldo, valorMensal)) {
