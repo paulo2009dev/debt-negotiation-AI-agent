@@ -1,5 +1,6 @@
 package negociador;
 
+import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
@@ -14,7 +15,7 @@ public class SimulacaoController {
     private final SimuladorDeParcelas simulador = new SimuladorDeParcelas();
 
     @PostMapping("/simulacoes")
-    public SimulacaoResponse simular(@RequestBody SimulacaoRequest pedido) {
+    public SimulacaoResponse simular(@Valid @RequestBody SimulacaoRequest pedido) {
         LocalDate hoje = LocalDate.now();
 
         Divida divida = new Divida(pedido.cliente(), pedido.valorOriginal(), pedido.vencimento());
