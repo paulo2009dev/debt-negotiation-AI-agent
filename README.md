@@ -1,4 +1,4 @@
-[Versão em português logo abaixo]
+Versão em português logo abaixo
 
 DEBT NEGOTIATION AI AGENT
 
@@ -77,8 +77,12 @@ ROADMAP
 
 - [x] Business rules in Java, with automated tests
 - [x] REST API with Spring Boot and PostgreSQL
-      
+- [ ] Understanding customer messages with AI
+- [ ] Negotiation agent with Spring AI
+- [ ] Public chat page
+
 ------------- pt-br:
+
 AGENTE DE IA PARA NEGOCIAÇÃO DE DÍVIDAS
 
 API REST em Java que gerencia dívidas em atraso e simula parcelamentos de acordo com o valor que o cliente pode pagar por mês.
